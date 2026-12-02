@@ -36,8 +36,8 @@ def generate_launch_description():
         [
             DeclareLaunchArgument(
                 "world",
-                default_value="apriltag1",
-                description="Gazebo world / apriltag bundle to detect (apriltag1-6, apriltag_single, actual_dock)",
+                default_value="docking_platform",
+                description="Gazebo world / apriltag bundle to detect (docking_platform, apriltag1-6, apriltag_single)",
             ),
             OpaqueFunction(function=_setup),
         ]

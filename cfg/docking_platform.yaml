@@ -31,5 +31,5 @@
         "5": [0.0, -0.2, 0.0]
         "6": [-0.2, 0.0, 0.0]
         "7": [0.0, 0.2, 0.0]
-      position: [5.0, 0.0, 0.0101] # Match the dock pose in actual_dock.sdf.
+      position: [5.0, 0.0, 0.1001] # Match the dock pose in docking_platform.sdf.
       orientation: [0.0, 0.0, 0.0]
