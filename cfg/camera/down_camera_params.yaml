@@ -9,7 +9,7 @@
     brightness: 0
     saturation: 0
     exposure: 10000
-    gain: 0
+    gain: 100
     frame_id: down_camera_optical_frame
     camera_name: down_camera
     camera_info_url: package://apriltag_ros/cfg/camera/down_camera.yaml
