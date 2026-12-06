@@ -29,7 +29,8 @@
 
 namespace
 {
-    struct CaptureSettings {
+    struct CaptureSettings
+    {
         std::string device;
         std::string pixel_format;
         int width;
